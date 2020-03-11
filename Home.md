@@ -1,8 +1,8 @@
 ## React Component (Correction)
 
-import React from 'react'
+` import React from 'react'
 
-`class SomeListComponent extends React.Component {
+class SomeListComponent extends React.Component {
   
   handleClick = (index) => {
     this.props.onClick(index)
@@ -21,7 +21,8 @@ import React from 'react'
   }
 }
 
-export default SomeListComponent`
+export default SomeListComponent `
+
 
 ## Problems
 1. constructer declared but no super(props) in it therefor it will have props undeclared error.
